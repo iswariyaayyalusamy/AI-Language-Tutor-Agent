@@ -1,0 +1,12 @@
+[client]
+showSidebarNavigation = false
+[theme]
+# Color Palette
+primaryColor = "#e22828"              # Indigo Accent
+backgroundColor = "#52ada4dd"           # Base Light Slate
+secondaryBackgroundColor = "#46987eb3"  # Soft Indigo-White
+textColor = "#371212"                 # Deep Navy Text
+
+# Typography
+font = "sans serif"               # Font family ('sans serif', 'serif', or 'monospace')
+baseFontSize = 18
